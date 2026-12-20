@@ -1,12 +1,22 @@
-# SpurAudio: An Audio Few-Shot Classification Library
+<div align="center">
 
-Official implementation for:
+<h1>SpurAudio: A Benchmark for Studying Shortcut Learning in Few-Shot Audio Classification</h1>
 
-**SpurAudio: A Benchmark for Studying Shortcut Learning in Few-Shot Audio Classification**
+[Giries Abu Ayoub](https://jerryaa98.github.io/)<sup>1\*</sup>, [Morad Tukan](https://muradtuk.github.io/)<sup>2\*</sup>, [Loay Mualem](https://loaym.github.io/)<sup>3†</sup>
 
-Authors: Anonymous (under review)
+<sup>1</sup>University of Haifa &nbsp; <sup>2</sup>Independent Researcher &nbsp; <sup>3</sup>University of Stuttgart · IMPRS-IS
 
-![SpurAudio logo](images/logo.png)
+<sup>\*</sup>Equal contribution &nbsp; <sup>†</sup>Corresponding author
+
+**AAAI 2027**
+
+[![Paper](https://img.shields.io/badge/Paper-arXiv-red.svg)](https://arxiv.org/abs/2605.13672)
+[![Website](https://img.shields.io/badge/Project-Website-green.svg)](https://jerryaa98.github.io/SpurAudio_website/)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
+</div>
+
+Official implementation of **SpurAudio**, an audio few-shot classification library and benchmark.
 
 ![IID vs OOD illustration](images/illustration_iid_vs_ood.png)
 
