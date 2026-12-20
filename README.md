@@ -6,7 +6,7 @@
 
 <sup>1</sup>University of Haifa &nbsp; <sup>2</sup>Independent Researcher &nbsp; <sup>3</sup>University of Stuttgart · IMPRS-IS
 
-<sup>\*</sup>Equal contribution &nbsp; <sup>†</sup>Corresponding author
+<sup>\*</sup>Equal contribution &nbsp; <sup>†</sup>Project lead
 
 **AAAI 2027**
 
