@@ -12,6 +12,7 @@
 
 [![Paper](https://img.shields.io/badge/Paper-arXiv-red.svg)](https://arxiv.org/abs/2605.13672)
 [![Website](https://img.shields.io/badge/Project-Website-green.svg)](https://jerryaa98.github.io/SpurAudio_website/)
+[![Dataset](https://img.shields.io/badge/Dataset-Hugging%20Face-yellow.svg)](https://huggingface.co/datasets/Jerryaa98/SpurAudio)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
 </div>
@@ -85,7 +86,7 @@ Each entry is a list of strings matching subfolder names under `SpurAudio_datase
 
 ### Downloading the dataset
 
-In the meantime, you can download the SpurAudio dataset (with its splits) from the anonymous Hugging Face repository: [`spuraudioNips/SpurAudio-neurips-anonym`](https://huggingface.co/datasets/spuraudioNips/SpurAudio-neurips-anonym).
+You can download the SpurAudio dataset (with its splits) from Hugging Face: [`Jerryaa98/SpurAudio`](https://huggingface.co/datasets/Jerryaa98/SpurAudio).
 
 To run the pipeline on it:
 
@@ -163,8 +164,8 @@ pip install -r requirements.txt
 ### 2) Dataset and metadata preparation
 
 SpurAudio can be constructed manually using the merging scripts, follow the ReadMe in the `Mixer` directory.
-SpurAudio can be downloaded from HuggingFace (link will go public soon)
-When downloaded from hugging face, unpack all train, validation and test directories into a single directory in order to work with this repo, the splits npy file will take the nescessary files for the task.
+SpurAudio can be downloaded from [Hugging Face](https://huggingface.co/datasets/Jerryaa98/SpurAudio).
+When downloaded from Hugging Face, unpack all train, validation and test directories into a single directory in order to work with this repo; the splits npy file will pick the necessary files for the task.
 
 Make sure these assets exist and match your local paths:
 
